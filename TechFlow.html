@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechFlow Solutions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+        .header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            display: block;
+            transform: scale(1);
+        }
+        .form-container {
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: block;
+        }
+        h2 {
+    text-align: center;
+}
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 5px;
+        }
+
+        .gender {
+            display: inline;
+            width: auto;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 8px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+            display: block;
+        }
+
+        .static-text {
+            background-color: rgb(13, 13, 111);
+            text-align: center;
+            margin-top: 10px;
+            color: white;
+            
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>TechFlow Solutions</h1>
+    </div>
+
+    <div class="form-container">
+        <h2>Create Account</h2>
+
+        <form>
+            <label>Email Address:</label>
+            <input type="email" required>
+
+            <label>Password:</label>
+            <input type="password" required>
+
+            <label>Confirm Password:</label>
+            <input type="password" required>
+
+           <label>Select Gender:</label>
+            <select>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <footer>
+         &copy; 2026 TechFlow Solutions. All Rights Reserved.
+    </footer>
+
+    <div class="static-text">
+        Current User : 1
+    </div>
+
+</body>
+</html>
